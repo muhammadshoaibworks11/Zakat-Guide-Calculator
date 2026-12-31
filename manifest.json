@@ -1,0 +1,26 @@
+{
+  "id": "/Zakat-Guide-Calculator/",
+  "name": "Zakat Guide & Calculator",
+  "short_name": "Zakat Guide",
+  "description": "Personal Zakat Management and Calculator",
+  "start_url": "/Zakat-Guide-Calculator/",
+  "scope": "/Zakat-Guide-Calculator/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#0b1020",
+  "theme_color": "#0b1020",
+  "icons": [
+    {
+      "src": "/Zakat-Guide-Calculator/icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/Zakat-Guide-Calculator/icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ]
+}
