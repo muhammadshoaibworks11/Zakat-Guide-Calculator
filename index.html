@@ -80,6 +80,12 @@ html, body {
 body.light .hamburgerBtn{background:linear-gradient(145deg,#fff,#edf2f7);color:#76520e;border-color:#cbd6e2}
 
 </style>
+<link rel="manifest" href="./manifest.json">
+<meta name="theme-color" content="#0b1020">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="Zakat Guide">
+<link rel="apple-touch-icon" href="./icons/icon-192.png">
 </head>
 <body>
 <div class="app">
@@ -588,6 +594,14 @@ document.addEventListener('click',e=>{if(e.target.closest('#langBtn,#langSetting
 <script>
 /* v1.1.2: Roman Urdu labels for previous-years opening balance. */
 (function(){const map={"Total Zakat obligation":"Kul Zakat zimmedari","Includes previous-years balance":"Pichlay saalon ka baqaya bhi shamil hai","Lifetime recorded":"Ab tak ki tamam adaigiyan","Includes opening previous-years balance":"Pichlay saalon ka ibtidai baqaya bhi shamil hai","Total obligation less all payments":"Kul zimmedari mein se tamam adaigiyan minus","Opening previous-years balance:":"Pichlay saalon ka ibtidai baqaya:","Set previous-years balance":"Pichlay saalon ka baqaya set karein","Previous-years opening balance":"Pichlay saalon ka ibtidai baqaya","Unpaid Zakat from previous years (PKR)":"Pichlay saalon ki baqi Zakat (PKR)","Enter one consolidated opening amount. It is kept separate from new year-wise assessments; payments reduce the combined outstanding balance.":"Aik majmoi ibtidai raqam darj karein. Yeh naye saalana hisaab se alag rahegi; adaigiyan majmoi baqaya kam karengi.","Save balance":"Baqaya mehfooz karein","Previous-years balance saved":"Pichlay saalon ka baqaya mehfooz ho gaya","Already paid cannot exceed the total liability.":"Pehle se ada shuda raqam kul qarz se zyada nahi ho sakti."};function run(){try{if(JSON.parse(localStorage.getItem('zakatGuideCalculator_v1')||'{}').lang!=='ur')return;const w=document.createTreeWalker(document.body,NodeFilter.SHOW_TEXT);let n;while(n=w.nextNode()){const k=n.nodeValue.trim();if(map[k])n.nodeValue=n.nodeValue.replace(k,map[k]);}}catch(e){}}document.addEventListener('DOMContentLoaded',run);new MutationObserver(run).observe(document.documentElement,{subtree:true,childList:true,characterData:true});})();
+</script>
+<script>
+if ("serviceWorker" in navigator) {
+  window.addEventListener("load", () => {
+    navigator.serviceWorker.register("./sw.js")
+      .catch(error => console.error("Service worker registration failed:", error));
+  });
+}
 </script>
 </body>
 </html>
